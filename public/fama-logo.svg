@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" preserveAspectRatio="xMinYMid meet">
+  <rect width="720" height="220" fill="none" />
+  <g fill="#000">
+    <!-- F -->
+    <rect x="0" y="0" width="40" height="120" />
+    <rect x="0" y="0" width="200" height="40" />
+    <rect x="0" y="60" width="130" height="30" />
+
+    <!-- A -->
+    <rect x="240" y="0" width="40" height="120" />
+    <rect x="360" y="0" width="40" height="120" />
+    <rect x="240" y="0" width="160" height="40" />
+    <rect x="240" y="68" width="120" height="30" />
+
+    <!-- M -->
+    <rect x="520" y="0" width="40" height="120" />
+    <rect x="620" y="0" width="40" height="120" />
+    <path d="M 560 0 H 600 L 580 60 L 560 0 Z" />
+    <rect x="560" y="60" width="40" height="60" />
+
+    <!-- A secondary -->
+    <rect x="680" y="0" width="40" height="120" />
+    <rect x="800" y="0" width="40" height="120" />
+    <rect x="680" y="0" width="160" height="40" />
+    <rect x="680" y="68" width="120" height="30" />
+  </g>
+  <text x="50%" y="190" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="24" letter-spacing="14" fill="#000">STUDIO</text>
+</svg>
